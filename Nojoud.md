@@ -1,1 +1,1 @@
-Hello
+Welcome to the my-repo wiki!
